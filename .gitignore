@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log
+
+# Dataset / large files (if you want to keep them local)
+# soil_analysis_data.csv
+# crop_production_data.csv
+
+# Models (optional: can include if too big)
+# crop_health_model.h5
+# crop_recommendation_model.pkl
+# irrigation_model.pkl

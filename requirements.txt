@@ -1,0 +1,9 @@
+streamlit
+numpy
+pandas
+requests
+scikit-learn
+opencv-python-headless
+joblib
+keras
+tensorflow
