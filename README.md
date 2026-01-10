@@ -46,7 +46,7 @@ _(Adjust based on your actual implementation)_
 
 ```bash
 # Clone the repository
-git clone https://github.com/Gopal562004/AgriVision-Focus-on-crop-monitoring-and-weather-forecasting.git
+git clone https://github.com/OnePiece28/AgriVision-Crop-Recommendation.git
 cd AgriVision-Focus-on-crop-monitoring-and-weather-forecasting
 
 # Install dependencies
